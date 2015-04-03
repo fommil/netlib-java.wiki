@@ -26,10 +26,16 @@ In Debian/Ubuntu it is `libblas.so.3`:
 sudo apt-get install blas
 ```
 
-In some distributions, in particular Fedora, `libblas.so.3` comes without CBLAS interface. 
+In some distributions, in particular Fedora 19 and RedHat 6.x, `libblas.so.3` comes without CBLAS interface. You can check it with:
+
+```
+objdump -T libblas.so.3 | grep "cblas"
+```
 You cannot use CBLAS from ATLAS or OpenBLAS because it links to their own functions and not to Fortran BLAS. 
 In this case you need to build reference BLAS and then CBLAS into shared library `.so` from [netlib web-site](http://www.netlib.org/blas/index.html).
 Original makefile builds static library so some configuration is needed.
+
+_By the way, RedHat 6.x has an older GCC compiler that has libgfortran library that is incompatible with netlib-java wrappers, so you might want to consider compiling GCC at least 4.8.2._
 
 Add to you path:
 
