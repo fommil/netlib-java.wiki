@@ -1,53 +1,45 @@
-GPUs and next generation hardware - Google's
-[TPU](https://cloudplatform.googleblog.com/2016/05/Google-supercharges-machine-learning-tasks-with-custom-chip.html) -
-are the workhorses of Big Data in the cloud.
 
+# Fund `netlib-java` to enable the machine learning revolution
+
+The `netlib-java` project is seeking funding to allow the machine learning/Big Data to reap the benefits of new GPU hardware on the Java virtual machine. 
+
+[According to Eric Schmidt](http://www.techinsider.io/eric-schmidt-smart-computers-will-create-wealth-2016-3), machine learning and Big Data are going to be at the core of wealth creation from the IT industry for the foreseeable future, with 35x growth in the last two years alone. The workhorses of this revolution are GPUs and next generation hardware, like Google's [TPU](https://cloudplatform.googleblog.com/2016/05/Google-supercharges-machine-learning-tasks-with-custom-chip.html) or [NVIDIA's DGX-1](http://www.nvidia.com/object/deep-learning-system.html). 
+
+All forms of machine learning require lightning-fast linear algebra operations. 
 `netlib-java` provides access to hardware-accelerated high performance
 linear algebra from the Java virtual machine and ships as a part of
-Spark (MLlib) - it is also widely used with Hadoop. But it can only
-continue to support and anticipate new hardware architectures and
-operating systems with funding.
+Spark (MLlib). It is also widely used with Hadoop. You can find out more details about it in [this talk](https://skillsmatter.com/skillscasts/5849-high-performance-linear-algebra-in-scala) and [slide deck](http://fommil.github.io/scalax14/#/). 
 
-# Need
+The explosion of new hardware architectures means that volunteer work on `netlib-java` is not enough to support and anticipate them all. In order to empower the community to fully embrace these new platforms and help build the next generation of applications, `netlib-java` needs funding. 
 
-We already see fragmentation in Big Data platforms, with each new
-application or platform creating tailored support for restricted
-algorithms on specific chipsets. It is a tactical necessity for each
-player to repeat the work of their competitors, with no advantage.
+A funded version of `netlib-java` will provide the strategic API for hardware-optimized linear algebra, building on decades of machine code optimization by experts. It will ensure that hardware acceleration for any new algorithm is instantly available and make upgrades to new hardware or OS effortless. It will allow customer-facing businesses to focus on solving their users' problems instead of spending endless, precious hours on low-level hardware integration and optimization. 
 
-By pooling resources, `netlib-java` can provide the strategic API for
-linear algebra operations that benefit from hardware acceleration,
-building on decades of machine code optimisation from the experts.
+# Specific Improvements
 
-# Benefit
+We have identified a few priority areas for improvement:- 
 
-A funded `netlib-java` means that when you need hardware acceleration
-for your new algorithm, it will already be available for you to use.
-When you upgrade your hardware or operating systems, they will already
-be supported.
+1. Continuous, automated release.
+2. Support for complex numbers. 
+3. Support for hardware-specific memory regions and NIO. 
 
-Customer-facing businesses can focus on solving their customer's
-problems, instead of spending their precious human resource on
-low-level hardware integration and optimisation issues.
+## Continuous Release / OS Support
 
-# Approach
-
-There are a few areas that require improvement:
-
-1. support for complex numbers
-2. support for hardware-specific memory regions and NIO
-3. an automated, continuous, release
-
+Today, releasing an update to `netlib-java` requires three physical
+computers and several hours of effort. With the advent of docker and
+cloud platforms, we can do better. With funding, we can provide binaries for any virtualised operating system, with snapshot releases on merges to master. ((something on why this is wonderful -- not necessarily fuzzy community aspects but for the developer))
 
 ## Complex Numbers / additional algorithms
 
-Complex numbers can only be supported by returning to the Fortran JVM
-compiler at the core of `netlib-java`. The compiler hasn't seen any
-code changes in nearly ten years and doesn't support a complex number
-representation that maps onto accelerated hardware. A redesign of the
-compiler would enable complex number support as well as simplifying
-the build and supporting additional Fortran algorithms beyond BLAS,
-LAPACK and ARPACK.
+Any application involving signal processing, audio or detailed image analysis requires fast Fourier transforms and thus complex numbers. 
+
+However, complex numbers can only be supported by returning to the Fortran JVM
+compiler at the core of `netlib-java`. The compiler hasn't seen any code
+changes in nearly ten years and doesn't support a complex number representation
+that maps onto accelerated hardware. 
+
+A redesign of the compiler would enable complex number support as well as
+simplifying the build and supporting additional Fortran algorithms beyond BLAS,
+LAPACK and ARPACK, ((enabling ??.))
 
 ## Special Memory / Hardware / NIO Safety
 
@@ -62,33 +54,18 @@ that may result in `OutOfMemory` exceptions. Using NIO (as an
 alternative to) JVM-managed memory would reduce the risk of such
 corner-case problems.
 
-## Continuous Release / OS Support
-
-Today, to release an update to `netlib-java` requires three physical
-computers and several hours of effort. With the advent of docker and
-cloud platforms, we can do better. There is no reason why we can't
-provide binaries for any operating system that can be virtualised,
-with snapshot releases on merges to master. The community then becomes
-empowered and there is even less need for any of us to write
-non-competitive tactical algorithms.
-
 # Funding
 
-If you are interested in funding this initiative, please get in
+If you are interested in contributing funding to this initiative, please get in
 touch by emailing me at `sam.halliday@gmail.com`
 
-Please note that I am only interested in serious financial
-commitments, not individual donations. If your organisation is unable
-to commit at least $10,000 to the pot, then I'm afraid the numbers
-just don't work out.
+While all interest is appreciated, at this point, we are seeking serious financial commitments -- at least $10,000 per organization -- not small individual donations. This is because we want to focus on providing the best, most scaleable solution, not on running a crowdfunding campaign. 
+
+You -- whether you are a machine learning startup or an established company using big data -- will benefit the most from `netlib-java`, and it is your help we want to take the project to the next level. 
+
 
 # Who Are You?
 
 [I am Sam Halliday](https://www.linkedin.com/in/samhalliday). I am a
 chartered mathematician and software engineer, based in London. I am
 the author of `netlib-java`.
-
-For more details on high performance linear algebra on the JVM, please
-watch
-[my talk at Scala eXchange 2014](https://skillsmatter.com/skillscasts/5849-high-performance-linear-algebra-in-scala)
-([follow along with high-res slides](http://fommil.github.io/scalax14/#/)).
