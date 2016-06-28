@@ -36,8 +36,7 @@ There are a few areas that require improvement:
 
 1. support for complex numbers
 2. support for hardware-specific memory regions and NIO
-4. an automated, continuous, release
-5. MultiBLAS
+3. an automated, continuous, release
 
 
 ## Complex Numbers / additional algorithms
