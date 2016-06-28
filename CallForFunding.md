@@ -3,10 +3,10 @@ GPUs and next generation hardware - Google's
 are the workhorses of Big Data in the cloud.
 
 `netlib-java` provides access to hardware-accelerated high performance
-linear algebra from the Java virtual machine. `netlib-java` ships as
-part of Spark's MLlib, and is widely used in Hadoop as other
-platforms. But it can only continue to support and anticipate new
-hardware architectures and operating systems with funding.
+linear algebra from the Java virtual machine and ships as a part of
+Spark (MLlib), and is widely used in Hadoop. But it can only continue
+to support and anticipate new hardware architectures and operating
+systems with funding.
 
 # Need
 
