@@ -1,9 +1,11 @@
 GPUs and next generation hardware - Google's
 [TPU](https://cloudplatform.googleblog.com/2016/05/Google-supercharges-machine-learning-tasks-with-custom-chip.html) -
-are the underpinning technologies of Big Data. `netlib-java`, which
-ships with Spark's MLlib and is widely used in Hadoop, can only
-continue to support and anticipate new hardware architectures with
-funding.
+are the underpinning technologies of Big Data.
+
+`netlib-java` provides access to High Performance Linear Algebra
+functions on the Java virtual machine. `netlib-java` ships as part of
+Spark's MLlib, and is widely used in Hadoop. But it can only continue
+to support and anticipate new hardware architectures with funding.
 
 # Need
 
@@ -85,3 +87,8 @@ just don't work out.
 [I am Sam Halliday](https://www.linkedin.com/in/samhalliday). I am a
 chartered mathematician and software engineer, based in London. I am
 the author of `netlib-java`.
+
+For more details on high performance linear algebra on the JVM, please
+watch
+[my talk at Scala eXchange 2014](https://skillsmatter.com/skillscasts/5849-high-performance-linear-algebra-in-scala)
+([follow along with high-res slides](http://fommil.github.io/scalax14/#/)).
