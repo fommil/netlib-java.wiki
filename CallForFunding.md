@@ -1,6 +1,7 @@
 GPUs and next generation hardware - Google's
 [TPU](https://cloudplatform.googleblog.com/2016/05/Google-supercharges-machine-learning-tasks-with-custom-chip.html) -
-are the underpinning technologies of Big Data. `netlib-java` can only
+are the underpinning technologies of Big Data. `netlib-java`, which
+ships with Spark's MLlib and is widely used in Hadoop, can only
 continue to support and anticipate new hardware architectures with
 funding.
 
@@ -78,3 +79,9 @@ Please note that I am only interested in serious financial
 commitments, not individual donations. If your organisation is unable
 to commit at least $10,000 to the pot, then I'm afraid the numbers
 just don't work out.
+
+# Who Are You?
+
+[I am Sam Halliday](https://www.linkedin.com/in/samhalliday). I am a
+chartered mathematician and software engineer, based in London. I am
+the author of `netlib-java`.
