@@ -1,4 +1,4 @@
-# Fund `netlib-java` to enable the machine learning revolution
+# Fund `netlib-java` to accelerate the machine learning revolution
 
 The `netlib-java` project is seeking funding to allow machine learning
 / Big Data to reap the benefits of new GPU hardware on the Java virtual
@@ -97,10 +97,9 @@ not small individual donations. This is because we want to focus on
 providing the best, most scalable solution, not on running a
 crowdfunding campaign.
 
-You -- whether you are a machine learning startup, a hardware
+**You** -- whether you are a machine learning startup, a hardware
 manufacturer, or an established company using big data -- will benefit
-the most from `netlib-java`, and it is your help we want to take the
-project to the next level.
+the most from `netlib-java`. We need your help to take the project to the next level. 
 
 # Who Are You?
 
