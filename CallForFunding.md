@@ -93,9 +93,9 @@ please get in touch by emailing me at `sam.halliday@gmail.com`
 
 While all interest is appreciated, at this point, we are seeking
 serious financial commitments -- at least $10,000 per organisation --
-not small individual donations. This is because we want to focus on
+not small individual donations. Ideally one organisation would fund me to perform all the necessary work on a 6 to 12 month contract. This is because we want to focus on
 providing the best, most scalable solution, not on running a
-crowdfunding campaign.
+crowdfunding campaign (and I cannot fit such a piece of work in between other fulltime work).
 
 **You** -- whether you are a machine learning startup, a hardware
 manufacturer, or an established company using big data -- will benefit
