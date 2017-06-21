@@ -104,5 +104,5 @@ the most from `netlib-java`. We need your help to take the project to the next l
 # Who Are You?
 
 [I am Sam Halliday](https://www.linkedin.com/in/samhalliday). I am a
-chartered mathematician and software engineer, based in London. I am
+chartered mathematician and software engineer, working from home in Scotland. I am
 the author of `netlib-java`.
